@@ -2,15 +2,16 @@
 
 All runs executed locally with custom C++17 / OpenMP code (no generator matrices downloaded or copied from any existing submission, website, or ancillary archive).
 
-## 1. Live Record Check
+## 1. Prior Record Check (`#823`, Discovery D6, `data/tasks.json`, and `#57`)
 
-Checked `OpenRSI-Foundation/physics-commons` (`--state all`, `[Problem 8]`):
+Checked `OpenRSI-Foundation/physics-commons` (`--state all`, `[Problem 8]`) and the OpenRSI-Physics website data (`data/tasks.json`, discovery `D6`):
 - **#823** (`CLOSED`, `accepted`, `checker-passed`): 12 gains over `rule1126`: `[[17,5,5]]`, `[[20,7,5]]`, `[[21,8,5]]`, `[[23,10,5]]`, `[[24,4,7]]`, `[[24,7,6]]`, `[[24,8,6]]`, `[[25,7,6]]`, `[[25,8,6]]`, `[[27,6,7]]`, `[[27,10,6]]`, `[[28,7,7]]`.
 - **#805** (`CLOSED`, `needs-review`): subset of `#823`.
 - **#1518** (`CLOSED`, `accepted`): classification of `[[23,10,5]]` with prime-order symmetry > 7.
-- **#57** (`OPEN`): status/audit issue noting the earlier `as1-qcode-astra-1` OpenPhysics-Bench run included 6 cells absent from `#823`: `[[18,3,6]]`, `[[19,3,6]]`, `[[22,9,5]]`, `[[26,9,6]]`, `[[29,8,7]]`, `[[30,6,8]]`.
+- **Discovery [D6](https://openrsi.foundation/openrsi-physics/discoveries/D6/) & [`data/tasks.json`](https://openrsi.foundation/openrsi-physics/data/tasks.json)** (already listed by 2026-12-08; earliest run finished 2026-11-03): covers 20 Grassl-table improvements, including `[[22,9,5]]` from the **Claude Opus 5.5** run `m1-qcode-claude-1` (13 improved cells, 8 independent constructions) and `[[30,6,8]]` from the **GPT-6.2 Astra** run `as1-qcode-astra-1` (6 further cells: `[[26,9,6]]`, `[[27,10,6]]`, `[[27,6,7]]`, `[[28,7,7]]`, `[[29,8,7]]`, `[[30,6,8]]`), plus `[[24,4,7]]` from **Claude Sonnet 5.5** (`sn1-qcode-claude-1`; Opus pilot also independently verified per D6) and overlapping cells from GPT-6.1 Sol, Gemini 4 Carbon, GPT-6.2 Astra, Fable 5.2, Gemini 4 Neon, and GPT-6.2 Sol.
+- **#57** (`OPEN`, opened 2026-12-02): status/audit issue reviewing the 20 D6 cells (listing the 8 upper-bound matches including `[[22,9,5]]`) and the six later `as1-qcode-astra-1` cells (including `[[30,6,8]]`). All 11 codes in this repository are accordingly claimed as an **independent reproduction**, not a record improvement.
 
-## 2. Successful From-Scratch Discoveries
+## 2. Successful From-Scratch Reproductions
 
 1. **Binary-symplectic CRT (`GF(2)[x]/(x^m - 1)`)**:
    - Produced `[[17,5,5]]` (`m=5`), `[[20,7,5]]` (`m=5, s=4, f=0`), `[[21,8,5]]` (`m=7`), and `[[23,10,5]]` (`m=11, s=2, f=1`).
